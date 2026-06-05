@@ -1,0 +1,112 @@
+<mxfile host="65bd71144e">
+    <diagram id="HWOtUJj4TDwwHdvZssgq" name="Page-1">
+        <mxGraphModel dx="-1861" dy="514" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1169" pageHeight="827" background="none" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="56" value="" style="group;fillColor=#f5f5f5;strokeColor=none;fontColor=#333333;glass=0;rounded=0;treeFolding=0;treeMoving=0;imageAspect=0;" parent="1" vertex="1" connectable="0">
+                    <mxGeometry x="2210" y="130" width="1150" height="520" as="geometry"/>
+                </mxCell>
+                <mxCell id="10" style="edgeStyle=orthogonalEdgeStyle;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;fillColor=#60a917;strokeColor=#2D7600;" parent="56" source="3" target="9" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="43" style="edgeStyle=orthogonalEdgeStyle;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;fillColor=#fa6800;strokeColor=#C73500;" parent="56" source="3" target="42" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="3" value="Bone fracture classification system" style="rounded=1;whiteSpace=wrap;html=1;" parent="56" vertex="1">
+                    <mxGeometry y="244.08163265306123" width="343.67816091954023" height="63.673469387755105" as="geometry"/>
+                </mxCell>
+                <mxCell id="42" value="Training Module" style="rounded=1;whiteSpace=wrap;html=1;" parent="56" vertex="1">
+                    <mxGeometry x="502.3" y="450" width="264.37" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="47" value="" style="group;" parent="56" vertex="1" connectable="0">
+                    <mxGeometry x="422.98850574712645" width="727.0114942528735" height="297.14285714285717" as="geometry"/>
+                </mxCell>
+                <mxCell id="12" style="edgeStyle=entityRelationEdgeStyle;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fillColor=#6a00ff;strokeColor=#3700CC;" parent="47" source="4" target="11" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="14" style="edgeStyle=none;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fillColor=#6a00ff;strokeColor=#3700CC;" parent="47" source="4" target="13" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="18" style="edgeStyle=entityRelationEdgeStyle;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fillColor=#6a00ff;strokeColor=#3700CC;" parent="47" source="4" target="16" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="4" value="Data collection module" style="rounded=1;whiteSpace=wrap;html=1;" parent="47" vertex="1">
+                    <mxGeometry x="59.48275862068965" y="42.44897959183674" width="264.367816091954" height="63.673469387755105" as="geometry"/>
+                </mxCell>
+                <mxCell id="26" style="edgeStyle=entityRelationEdgeStyle;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fillColor=#1ba1e2;strokeColor=#006EAF;" parent="47" source="5" target="25" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="28" style="edgeStyle=none;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fillColor=#1ba1e2;strokeColor=#006EAF;" parent="47" source="5" target="27" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="30" style="edgeStyle=entityRelationEdgeStyle;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fillColor=#1ba1e2;strokeColor=#006EAF;" parent="47" source="5" target="29" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="5" value="Data processing module" style="rounded=1;whiteSpace=wrap;html=1;" parent="47" vertex="1">
+                    <mxGeometry x="59.48275862068965" y="201.63265306122452" width="264.367816091954" height="63.673469387755105" as="geometry"/>
+                </mxCell>
+                <mxCell id="11" value="Compile Domprehensive Dataset" style="rounded=1;whiteSpace=wrap;html=1;" parent="47" vertex="1">
+                    <mxGeometry x="449.4252873563218" width="277.5862068965517" height="31.836734693877553" as="geometry"/>
+                </mxCell>
+                <mxCell id="13" value="Diverse Sources" style="rounded=1;whiteSpace=wrap;html=1;" parent="47" vertex="1">
+                    <mxGeometry x="449.4252873563218" y="58.36734693877551" width="277.5862068965517" height="31.836734693877553" as="geometry"/>
+                </mxCell>
+                <mxCell id="16" value="Collect Details" style="rounded=1;whiteSpace=wrap;html=1;" parent="47" vertex="1">
+                    <mxGeometry x="449.4252873563218" y="116.73469387755102" width="277.5862068965517" height="31.836734693877553" as="geometry"/>
+                </mxCell>
+                <mxCell id="25" value="Standardize images" style="rounded=1;whiteSpace=wrap;html=1;" parent="47" vertex="1">
+                    <mxGeometry x="449.4252873563218" y="169.79591836734696" width="277.5862068965517" height="31.836734693877553" as="geometry"/>
+                </mxCell>
+                <mxCell id="27" value="Agumentation" style="rounded=1;whiteSpace=wrap;html=1;" parent="47" vertex="1">
+                    <mxGeometry x="449.4252873563218" y="217.55102040816328" width="277.5862068965517" height="31.836734693877553" as="geometry"/>
+                </mxCell>
+                <mxCell id="29" value="Filter low-Quality/Currepted images" style="rounded=1;whiteSpace=wrap;html=1;" parent="47" vertex="1">
+                    <mxGeometry x="449.4252873563218" y="265.30612244897964" width="277.5862068965517" height="31.836734693877553" as="geometry"/>
+                </mxCell>
+                <mxCell id="49" value="" style="group;" parent="56" vertex="1" connectable="0">
+                    <mxGeometry x="502.2988505747126" y="318.36734693877554" width="647.7011494252873" height="159.18367346938777" as="geometry"/>
+                </mxCell>
+                <mxCell id="36" value="" style="group;" parent="49" vertex="1" connectable="0">
+                    <mxGeometry x="370.1149425287356" width="277.5862068965517" height="159.18367346938777" as="geometry"/>
+                </mxCell>
+                <mxCell id="32" value="Use pre-traind CNN&#39;s" style="rounded=1;whiteSpace=wrap;html=1;" parent="36" vertex="1">
+                    <mxGeometry width="277.5862068965517" height="31.836734693877553" as="geometry"/>
+                </mxCell>
+                <mxCell id="33" value="Finetune for fracture classification&lt;span style=&quot;font-family: monospace; font-size: 0px; text-align: start; text-wrap-mode: nowrap;&quot;&gt;%3CmxGraphModel%3E%3Croot%3E%3CmxCell%20id%3D%220%22%2F%3E%3CmxCell%20id%3D%221%22%20parent%3D%220%22%2F%3E%3CmxCell%20id%3D%222%22%20value%3D%22Use%20pre-traind%20CNN&#39;s%22%20style%3D%22rounded%3D1%3BwhiteSpace%3Dwrap%3Bhtml%3D1%3B%22%20vertex%3D%221%22%20parent%3D%221%22%3E%3CmxGeometry%20x%3D%22680%22%20y%3D%22390%22%20width%3D%22210%22%20height%3D%2230%22%20as%3D%22geometry%22%2F%3E%3C%2FmxCell%3E%3C%2Froot%3E%3C%2FmxGraphModel%3E&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="36" vertex="1">
+                    <mxGeometry y="42.44897959183674" width="277.5862068965517" height="31.836734693877553" as="geometry"/>
+                </mxCell>
+                <mxCell id="34" value="Add custome ML layer" style="rounded=1;whiteSpace=wrap;html=1;" parent="36" vertex="1">
+                    <mxGeometry y="84.89795918367348" width="277.5862068965517" height="31.836734693877553" as="geometry"/>
+                </mxCell>
+                <mxCell id="35" value="Use categorical cross entropy loss" style="rounded=1;whiteSpace=wrap;html=1;" parent="36" vertex="1">
+                    <mxGeometry y="127.34693877551021" width="277.5862068965517" height="31.836734693877553" as="geometry"/>
+                </mxCell>
+                <mxCell id="48" value="" style="group;" parent="49" vertex="1" connectable="0">
+                    <mxGeometry y="53.06122448979592" width="263.04597701149424" height="63.673469387755105" as="geometry"/>
+                </mxCell>
+                <mxCell id="9" value="Model Building module" style="rounded=1;whiteSpace=wrap;html=1;" parent="48" vertex="1">
+                    <mxGeometry width="263.04597701149424" height="63.673469387755105" as="geometry"/>
+                </mxCell>
+                <mxCell id="37" style="edgeStyle=entityRelationEdgeStyle;html=1;entryX=0;entryY=0.75;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fillColor=#60a917;strokeColor=#2D7600;" parent="49" source="9" target="32" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="38" style="edgeStyle=entityRelationEdgeStyle;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fillColor=#60a917;strokeColor=#2D7600;" parent="49" source="9" target="33" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="39" style="edgeStyle=entityRelationEdgeStyle;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fillColor=#60a917;strokeColor=#2D7600;" parent="49" source="9" target="34" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="40" style="edgeStyle=entityRelationEdgeStyle;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fillColor=#60a917;strokeColor=#2D7600;" parent="49" source="9" target="35" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="7" style="edgeStyle=orthogonalEdgeStyle;html=1;entryX=0;entryY=0.75;entryDx=0;entryDy=0;curved=1;fillColor=#6a00ff;strokeColor=#3700CC;" parent="56" source="3" target="4" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="8" style="edgeStyle=entityRelationEdgeStyle;html=1;fillColor=#1ba1e2;strokeColor=#006EAF;" parent="56" source="3" target="5" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

@@ -1,0 +1,67 @@
+{% extends 'index.html' %}
+
+{% block navbar %}
+<ul class="navbar-nav ml-auto">
+    <li class="nav-item">
+        <a class="nav-link" href="{{url_for('home')}}" style="color: white;">Home</a>
+    </li>
+    <li class="nav-item active">
+        <a class="nav-link" href="{{url_for('about')}}" style="color: yellow; padding-left: 30px;">About</a>
+    </li>
+    <li class="nav-item">
+        <a class="nav-link" href="{{url_for('prediction')}}" style="color: white; padding-left: 30px;">Prediction</a>
+    </li>
+    <li class="nav-item">
+        <a class="nav-link" href="{{url_for('index')}}" style="color: white; padding-left: 30px;">Logout</a>
+    </li>
+</ul>
+{% endblock %}
+
+{% block content %}
+<div style="min-height: 650px; height: 100vh; background-color: rgba(0, 0, 0, 0.63); padding: 50px 0;">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-md-8 col-lg-6 text-center">
+                <h2 class="contact_taital"
+                    style="color: white; text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5); margin-bottom: 30px; margin-top: 20px;">
+                    About</h2>
+                <p
+                    style="background-color: rgba(0, 0, 0, 0.3); color: white; padding: 20px; border-radius: 10px; text-align: justify; font-size: 1.1rem; line-height: 1.6;">
+                    The topic of bone fracture classification using deep learning is chosen due to its significant
+                    impact on medical diagnostics and the growing potential of artificial intelligence in healthcare.
+                    Manual interpretation of X-ray images can be challenging, especially in settings with limited
+                    medical expertise or high patient loads. Automating this process using deep learning can assist
+                    healthcare professionals in making faster and more accurate decisions. This project explores how
+                    deep learning architectures, such as VGG19, MobileNet, EfficientNet, and DenseNet, can be enhanced
+                    with classifiers like SVM and Random Forest. The topic aligns with current trends in AI-driven
+                    medical research and provides a valuable learning experience in combining machine learning models
+                    with practical applications.
+                </p>
+                <h5 style="color: white; text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5); margin-top: 20px;">
+                    "Smart X-rays: Enhancing Fracture Detection through AI"
+                </h5>
+            </div>
+        </div>
+    </div>
+</div>
+<style>
+    p {
+        transition: all 0.3s ease;
+    }
+
+    @media (max-width: 768px) {
+        .contact_taital {
+            font-size: 1.8rem;
+        }
+
+        p {
+            font-size: 1rem;
+            padding: 15px;
+        }
+
+        h5 {
+            font-size: 1.2rem;
+        }
+    }
+</style>
+{% endblock %}
